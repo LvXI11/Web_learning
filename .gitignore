@@ -1,0 +1,38 @@
+# ========== IDEA 工程配置（每个人本机不一样，不进仓库）==========
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ========== 编译产物 ==========
+out/
+target/
+build/
+*.class
+WEB-INF/classes/
+WEB-INF/classes-test/
+
+# ========== 容器自带的 API jar（绝对不能进仓库）==========
+# 别人要跑就用自己的 Tomcat 里的 servlet-api.jar，这个包不该被提交
+**/servlet-api*.jar
+**/jsp-api*.jar
+**/tomcat-embed*.jar
+
+# ========== 系统/编辑器杂项 ==========
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.bak
+*.bak-*
+
+# ========== 日志与临时文件 ==========
+*.log
+logs/
+temp/
+work/
+
+# ========== 你自己存密码/密钥之类的文件（有就留着这行）==========
+*.local
+*.secret
+.env
